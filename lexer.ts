@@ -77,8 +77,32 @@ export enum TokenType {
 }
 
 const Keywords: Record<string, TokenType> = {
-    "letithappen": TokenType.Let,
-    "comeback": TokenType.Return,
+    // Variables
+    "baka": TokenType.Let,
+
+    // Output
+    "sugoi": TokenType.Print,
+
+    // Conditionals
+    "tsundere": TokenType.If,
+    "nani": TokenType.Else,
+
+    // Booleans
+    "kawaii": TokenType.True,
+    "yabai": TokenType.False,
+
+    // Functions
+    "senpai": TokenType.Function,
+    "kohai": TokenType.Return,
+
+    // Loops
+    "ganbare": TokenType.While,
+
+    // Loop control
+    "yamete": TokenType.Break,
+
+
+
 }
 
 
