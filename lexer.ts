@@ -4,7 +4,7 @@
 export enum TokenType {
   // ===== Special =====
   Illegal,
-  EOF,
+  EOF, // Signiies End of File
 
   
   // ===== Literals =====
@@ -200,7 +200,9 @@ export function tokenize(sourceCode: string): Token[] {
 
         //return tokens;
     }
-return tokens;
+
+    tokens.push({type: TokenType.EOF, VALUE: "EndOfFile"});
+    return tokens;
 }
 
 
