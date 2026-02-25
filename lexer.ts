@@ -6,6 +6,7 @@ export enum TokenType {
   Illegal,
   EOF,
 
+  
   // ===== Literals =====
   Identifier,
   Number,
@@ -79,6 +80,8 @@ export enum TokenType {
 const Keywords: Record<string, TokenType> = {
     "letithappen": TokenType.Let,
     "comeback": TokenType.Return,
+    "show": TokenType.Print,
+    
 }
 
 
