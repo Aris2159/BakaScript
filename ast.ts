@@ -24,3 +24,5 @@ export interface BinaryExpr extends Statment {
     right: Expr;
     operator: string;
 }
+
+export interface Expr extends Statment {}
