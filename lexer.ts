@@ -78,6 +78,11 @@ export enum TokenType {
 
 const Keywords: Record<string, TokenType> = {
     // Variables
+
+
+  Function,
+  BinaryOperator,
+
     "baka": TokenType.Let,
 
     // Output
@@ -96,11 +101,14 @@ const Keywords: Record<string, TokenType> = {
     "kohai": TokenType.Return,
 
     // Loops
-    "ganbare": TokenType.While,
+    "yuri": TokenType.While,
+    "yaoi": TokenType.For,
 
     // Loop control
     "yamete": TokenType.Break,
+    "uwu": TokenType.Continue,
 
+    "trauma": TokenType.Const,
 
 
 }
